@@ -1,0 +1,13 @@
+{
+  "source": "D:\\Computer_Vision_RecruitBots_AI\\Assignment\\FloorPlan1.pdf",
+  "dpi": 300,
+  "mm_per_pixel": 12.702622909868968,
+  "scale_support": 48,
+  "scale_method": "vector dimension consensus",
+  "walls": 78,
+  "openings": 52,
+  "unmatched_openings": 3,
+  "unassigned_walls": 45,
+  "grid_lines": 14,
+  "status": "heuristic candidates; review required"
+}

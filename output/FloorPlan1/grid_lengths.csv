@@ -1,0 +1,15 @@
+﻿grid,orientation,wall_count,total_length_mm,wall_ids
+1,horizontal,4,23620.6,WL005;WL006;WL007;WL008
+2,horizontal,4,25157.5,WL016;WL017;WL018;WL019
+3,horizontal,1,603.4,WL023
+4,horizontal,6,31381.8,WL034;WL035;WL036;WL037;WL038;WL039
+A,vertical,3,8523.4,WL046;WL047;WL048
+B,vertical,2,11000.4,WL057;WL058
+C,vertical,1,5500.2,WL059
+D,vertical,2,11000.4,WL060;WL061
+E,vertical,2,11381.6,WL063;WL064
+F,vertical,2,11254.6,WL065;WL066
+G,vertical,2,11000.4,WL069;WL070
+H,vertical,1,13655.3,WL071
+I,vertical,1,997.2,WL073
+J,vertical,2,11394.2,WL074;WL075
